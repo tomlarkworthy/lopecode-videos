@@ -14,3 +14,7 @@ content/live2026/clips/aws-injection/aws-injection.mp4
 
 # Fairy Dog stream key + VDO.Ninja room.
 content/fairy-dog/local.json
+
+# Chrome Driver: the raw screen recording (shows a delivery address) and build intermediates.
+content/chrome-driver/clips/*.mov
+content/chrome-driver/clips/*/build/
